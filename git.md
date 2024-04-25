@@ -1,0 +1,2 @@
+* [Documentation](https://git-scm.com/doc)
+* [Configure Git to add a commit message prefix for all repos](https://github.com/RodrigoMattosoSilveira/go-tutorial/wiki/Configure-Git-to-add-a-commit-message-prefix-for-all-repos)
