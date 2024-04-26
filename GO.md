@@ -12,6 +12,11 @@
   * [GO.WORK best practices](https://github.com/RodrigoMattosoSilveira/go-tutorial/wiki/GO.WORK-best-practices)
 * Databases
   * [Assessing databases](https://go.dev/doc/database/)
+    * mysql 
+      * installed MySQL database without a root password. To secure it run: `mysql_secure_installation` 
+      * MySQL is configured to only allow connections from localhost by default. To connect run: `mysql -u root`
+      * To start mysql now and restart at login: `brew services start mysql`
+      * Or, if you don't want/need a background service you can just run: `/usr/local/opt/mysql/bin/mysqld_safe --datadir\=/usr/local/var/mysql`
 # Links and References
 * [GO Documentation](https://go.dev/doc/)
 * [Practical GO Lessons](https://www.practical-go-lessons.com/)
