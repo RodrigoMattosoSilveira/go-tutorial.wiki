@@ -13,10 +13,9 @@
 * Databases
   * [Assessing databases](https://go.dev/doc/database/)
     * mysql 
-      * installed MySQL database without a root password. To secure it run: `mysql_secure_installation` 
-      * MySQL is configured to only allow connections from localhost by default. To connect run: `mysql -u root`
-      * To start mysql now and restart at login: `brew services start mysql`
-      * Or, if you don't want/need a background service you can just run: `/usr/local/opt/mysql/bin/mysqld_safe --datadir\=/usr/local/var/mysql`
+      * installed MySQL database using [Oracle's installation](https://dev.mysql.com/doc/mysql-macos-excerpt/8.3/en/macos-installation.html) (brew did not work)
+      * MySQL is configured to only allow connections from localhost by default. 
+      * To connect run: `mysql -u root p<<root password>>`
 # Links and References
 * [GO Documentation](https://go.dev/doc/)
 * [Practical GO Lessons](https://www.practical-go-lessons.com/)
